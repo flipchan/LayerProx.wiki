@@ -1,4 +1,6 @@
 logfile of when i runed the debian installer on a fresh debian 8 box
+i got a pip error which i solved by downloading cffi 1.7.0
+documented here: https://github.com/flipchan/LayerProx/blob/master/documentation/install/problems_and_fixes.md
 root@localhost:~/LayerProx# ./debian_installer
 
 Debian installer
