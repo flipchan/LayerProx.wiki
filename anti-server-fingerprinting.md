@@ -6,6 +6,6 @@ root@box:~# curl -I http://127.0.0.1:80/
 HTTP/1.0 200 OK
 Content-Type: text/html; charset=utf-8
 Content-Length: 198
-Server: amiIN9vf36G1T3xzpg==
+Server: amiIN9vf36G1T3xzpg
 Date: Sat, 26 Nov 2016 10:24:22 GMT
 ```
