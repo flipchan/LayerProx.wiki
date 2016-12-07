@@ -6,9 +6,11 @@ run pwd to get the current directory, configure the layerprox and layerprox.serv
 
 `scp layerprox /etc/init.d/layerprox`
 
-create pid file
+create pid file:
 
 `echo ' ' > /run/layerprox.pid`
 
 `scp layerprox.service /lib/systemd/system/layerprox.service`
 
+run it:
+`service layerprox start`
