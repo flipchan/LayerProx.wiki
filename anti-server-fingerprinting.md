@@ -11,3 +11,8 @@ Date: Sat, 26 Nov 2016 10:24:22 GMT
 ```
 
 you can also use this to make it look like it's running nginx or cloak it in to another webserver
+
+if you want it to look like a regular webserver i have added a module for that
+LayerProx/documentation/web_anti_finger
+
+this will select each time randomly select between nginx, apache, varnish and display a fake server header with a it
